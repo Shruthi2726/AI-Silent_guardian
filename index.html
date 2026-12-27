@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Silent Guardian</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>AI Silent Guardian</h1>
+
+<p>Status: <span id="status">Initializing...</span></p>
+
+<button onclick="triggerSOS()">🚨 SOS</button>
+
+<h3>Add Emergency Contact</h3>
+
+<input id="contactName" placeholder="Name">
+<input id="contactPhone" placeholder="Phone">
+
+<button onclick="addContact()">Add</button>
+
+<ul id="contactList"></ul>
+
+<h3>Detected Speech</h3>
+<p id="speechText">Listening...</p>
+
+<h3>Risk Score</h3>
+<p id="riskScore">0%</p>
+
+<h3>Location</h3>
+<p id="location"></p>
+
+<h3>Safety Guidance</h3>
+<p id="guidance"></p>
+
+<video id="video" width="300" autoplay muted></video>
+
+<script src="script.js"></script>
+
+</body>
+</html>
